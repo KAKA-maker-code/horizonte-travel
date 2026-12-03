@@ -37,3 +37,9 @@ Comprueba que se muestran el catálogo y las ofertas; que el buscador y el filtr
 ## Uso educativo
 
 No es una agencia comercial. Los viajes y precios son ejemplos para clase. No se realizan reservas ni se envían datos a terceros. No publiques credenciales ni datos personales en el repositorio.
+
+## Ampliación de documentación (UA3)
+
+- **Requisitos de ejecución:** Navegador web moderno con JavaScript habilitado y editor de texto o código (como Visual Studio Code). Funciona en local sin servidor obligatorio, o en XAMPP (`htdocs/horizonte-travel`) con Apache activo.
+- **Cómo comprobar la web:** Abrir `index.html` (o cargar el proyecto en local), verificar que se muestran los destinos y ofertas, probar el buscador y el filtro por tipo de viaje, abrir y cerrar una ficha de destino y comprobar la validación y confirmación simulada del formulario con datos ficticios.
+- **Archivos principales:** `index.html` (estructura), `css/styles.css` (estilos), `js/destinos.js` (datos), `js/app.js` (interactividad y formulario), `assets/img/` (ilustraciones SVG), `VERSION` (versión actual) y `.gitignore` (exclusiones).
