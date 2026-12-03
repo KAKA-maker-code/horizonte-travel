@@ -38,6 +38,8 @@ Comprueba que se muestran el catálogo y las ofertas; que el buscador y el filtr
 
 No es una agencia comercial. Los viajes y precios son ejemplos para clase. No se realizan reservas ni se envían datos a terceros. No publiques credenciales ni datos personales en el repositorio.
 
+Proyecto ficticio de práctica/laboratorio sin reservas ni datos reales
+
 ## Ampliación de documentación (UA3)
 
 - **Requisitos de ejecución:** Navegador web moderno con JavaScript habilitado y editor de texto o código (como Visual Studio Code). Funciona en local sin servidor obligatorio, o en XAMPP (`htdocs/horizonte-travel`) con Apache activo.
