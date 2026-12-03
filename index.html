@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Horizonte Travel, agencia de viajes ficticia para el laboratorio de Git.">
+  <title>Horizonte Travel | Viaja a tu manera</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/destinos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header" id="inicio">
+    <div class="container nav">
+      <a class="brand" href="#inicio"><img src="assets/img/logo.svg" width="42" height="42" alt=""><span>horizonte<span
+            class="brand-accent">.</span><small>TRAVEL STUDIO</small></span></a>
+      <nav aria-label="Navegación principal"><a href="#destinos">Destinos</a><a href="#ofertas">Ofertas</a><a
+          href="#informacion">Tu viaje</a><a class="nav-cta" href="#contacto">Contáctanos ↗</a></nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-art"></div>
+      <div class="hero-text">
+        <p class="eyebrow light">VIAJES QUE DEJAN HUELLA</p>
+        <h1 id="hero-title">El mundo<br>te espera.</h1>
+        <p>Descubre lugares extraordinarios, encuentra tu próxima aventura y diseña un viaje a tu medida.</p><a
+          class="button primary" href="#destinos">Explorar destinos <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-caption"><span>01 / 06</span><span>Inspiración · Costa mediterránea</span></div>
+    </section>
+    <section class="benefits container" aria-label="Ventajas">
+      <div><span class="benefit-icon">✧</span><span><b>Selección cuidada</b><small>Viajes con
+            personalidad</small></span></div>
+      <div><span class="benefit-icon">◎</span><span><b>Rutas a tu ritmo</b><small>Escapadas y grandes
+            viajes</small></span></div>
+      <div><span class="benefit-icon">↗</span><span><b>Asesoramiento</b><small>Ideas para tu próxima
+            aventura</small></span></div>
+    </section>
+    <section id="destinos" class="section container" aria-labelledby="catalogo-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ENCUENTRA TU PRÓXIMO RUMBO</p>
+          <h2 id="catalogo-title">Destinos para descubrir</h2>
+        </div>
+        <p>De las islas a las grandes ciudades. Elige dónde empieza tu próxima historia.</p>
+      </div>
+      <div class="filters"><label class="search"><span>Buscar destino</span><input id="buscador" type="search"
+            placeholder="Ciudad, país o actividad…" autocomplete="off"></label><label><span>Tipo de viaje</span><select
+            id="tipo">
+            <option value="todos">Todos los tipos</option>
+            <option value="playa">Playa e islas</option>
+            <option value="ciudad">Ciudad y cultura</option>
+            <option value="naturaleza">Naturaleza</option>
+          </select></label><button class="button outline" id="limpiar" type="button">Limpiar filtros</button></div>
+      <p class="result-count" id="resultado" role="status" aria-live="polite"></p>
+      <div class="cards" id="catalogo"></div>
+      <noscript>
+        <p>Activa JavaScript para consultar el catálogo.</p>
+      </noscript>
+    </section>
+    <section id="ofertas" class="offer-section" aria-labelledby="ofertas-title">
+      <div class="container section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ESCAPADAS CON VENTAJA</p>
+            <h2 id="ofertas-title">Ofertas seleccionadas</h2>
+          </div>
+          <p>Precios orientativos por persona para imaginar tu próximo viaje.</p>
+        </div>
+        <div class="cards offers" id="lista-ofertas"></div>
+      </div>
+    </section>
+    <section id="informacion" class="section container" aria-labelledby="info-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ANTES DE HACER LA MALETA</p>
+          <h2 id="info-title">Viaja con tranquilidad</h2>
+        </div>
+        <p>Prepara lo importante antes de salir.</p>
+      </div>
+      <div class="info-grid">
+        <article><span>01 / DOCUMENTOS</span>
+          <h3>Revisa tus documentos</h3>
+          <p>Comprueba el DNI o pasaporte, los requisitos de entrada y la documentación necesaria para tu destino.</p>
+        </article>
+        <article><span>02 / EQUIPAJE</span>
+          <h3>Prepara tu equipaje</h3>
+          <p>Consulta las condiciones de tu transporte, las dimensiones permitidas y la previsión meteorológica.</p>
+        </article>
+        <article><span>03 / PLANIFICACIÓN</span>
+          <h3>Organiza tu itinerario</h3>
+          <p>Reserva tiempo para descansar, revisa las condiciones de cancelación y valora un seguro de viaje.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contacto" class="contact container" aria-labelledby="contacto-title">
+      <div class="contact-copy">
+        <p class="eyebrow light">HABLEMOS DE TU VIAJE</p>
+        <h2 id="contacto-title">¿A dónde<br>nos vamos?</h2>
+        <p>Cuéntanos qué tienes en mente. Este formulario es una demostración educativa: no se envían ni guardan datos.
+        </p><span class="contact-label">HORIZONTE TRAVEL / LABORATORIO</span>
+      </div>
+      <form id="contact-form">
+        <div class="form-grid"><label>Nombre<input name="nombre" required maxlength="80"
+              placeholder="Nombre de prueba"></label><label>Correo electrónico<input name="email" type="email" required
+              maxlength="120" placeholder="viajero@example.test"></label></div><label>Destino de interés<select
+            name="destino" id="contact-destino" required>
+            <option value="">Selecciona un destino</option>
+            <option value="Otro">Otro destino</option>
+          </select></label><label>Mensaje<textarea name="mensaje" required minlength="10" maxlength="500" rows="4"
+            placeholder="Cuéntanos tus preferencias (mínimo 10 caracteres)"></textarea></label><button
+          class="button primary" type="submit">Simular solicitud ↗</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="container footer"><a class="brand" href="#inicio"><img src="assets/img/logo.svg" width="36" height="36"
+        alt=""><span>horizonte<span class="brand-accent">.</span></span></a>
+    <p>Proyecto ficticio de aula · Sin reservas reales · <span id="version">v1.0.0</span></p><a href="#inicio">Volver
+      arriba ↑</a>
+  </footer>
+  <dialog id="detalle" aria-labelledby="detalle-titulo"><button type="button" class="close"
+      aria-label="Cerrar ficha">×</button><img id="detalle-imagen" alt="">
+    <div class="dialog-body">
+      <p id="detalle-pais" class="eyebrow"></p>
+      <h2 id="detalle-titulo"></h2>
+      <p id="detalle-descripcion"></p>
+      <p id="detalle-actividades"></p>
+      <p id="detalle-precio" class="detail-price"></p><button class="button primary" id="interes" type="button">Me
+        interesa este viaje ↗</button>
+    </div>
+  </dialog>
+</body>
+
+</html>

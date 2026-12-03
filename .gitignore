@@ -1,0 +1,7 @@
+# Archivos privados y temporales (no versionar)
+.env
+*.log
+/config/app.local.php
+/backups/
+.DS_Store
+Thumbs.db

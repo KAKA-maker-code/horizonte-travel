@@ -1,0 +1,81 @@
+// Catálogo inicial de Horizonte Travel. Precios ficticios por persona.
+const DESTINOS = [
+  {
+    id: "tenerife",
+    nombre: "Tenerife",
+    pais: "España",
+    tipo: "playa",
+    dias: 5,
+    precio: 390,
+    oferta: 329,
+    imagen: "assets/img/tenerife.svg",
+    descripcion:
+      "Playas volcánicas, paisajes del Teide y pueblos llenos de encanto.",
+    actividades: "Senderismo, playa y gastronomía",
+  },
+  {
+    id: "lisboa",
+    nombre: "Lisboa",
+    pais: "Portugal",
+    tipo: "ciudad",
+    dias: 4,
+    precio: 310,
+    oferta: null,
+    imagen: "assets/img/lisboa.svg",
+    descripcion:
+      "Tranvías, miradores sobre el Tajo y barrios históricos para perderse.",
+    actividades: "Cultura, miradores y gastronomía",
+  },
+  {
+    id: "santorini",
+    nombre: "Santorini",
+    pais: "Grecia",
+    tipo: "playa",
+    dias: 6,
+    precio: 790,
+    oferta: 649,
+    imagen: "assets/img/santorini.svg",
+    descripcion:
+      "Casas blancas, cúpulas azules y atardeceres sobre el mar Egeo.",
+    actividades: "Playa, fotografía y paseos",
+  },
+  {
+    id: "dolomitas",
+    nombre: "Dolomitas",
+    pais: "Italia",
+    tipo: "naturaleza",
+    dias: 7,
+    precio: 850,
+    oferta: null,
+    imagen: "assets/img/dolomitas.svg",
+    descripcion:
+      "Montañas imponentes, lagos cristalinos y rutas entre bosques alpinos.",
+    actividades: "Senderismo, naturaleza y lagos",
+  },
+  {
+    id: "kyoto",
+    nombre: "Kioto",
+    pais: "Japón",
+    tipo: "ciudad",
+    dias: 9,
+    precio: 1590,
+    oferta: null,
+    imagen: "assets/img/kyoto.svg",
+    descripcion:
+      "Templos, jardines tranquilos y calles tradicionales entre montañas.",
+    actividades: "Cultura, templos y jardines",
+  },
+  {
+    id: "islandia",
+    nombre: "Sur de Islandia",
+    pais: "Islandia",
+    tipo: "naturaleza",
+    dias: 8,
+    precio: 1190,
+    oferta: 995,
+    imagen: "assets/img/islandia.svg",
+    descripcion:
+      "Cascadas, playas negras y horizontes de una naturaleza sorprendente.",
+    actividades: "Cascadas, glaciares y fotografía",
+  },
+];
